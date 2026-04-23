@@ -58,9 +58,9 @@ const Contact = () => {
             <div className="social-section">
               <h3 className="social-title">Suivez-nous</h3>
               <div className="social-links">
-                <a href="#" className="social-link" style={{'--sc': '#E1306C'}}>📸 Instagram</a>
-                <a href="#" className="social-link" style={{'--sc': '#1877F2'}}>👍 Facebook</a>
-                <a href="#" className="social-link" style={{'--sc': '#25D366'}}>💬 WhatsApp</a>
+                <a href="https://instagram.com" className="social-link" style={{'--sc': '#E1306C'}}>📸 Instagram</a>
+                <a href="https://facebook.com" className="social-link" style={{'--sc': '#1877F2'}}>👍 Facebook</a>
+                <a href="https://wa.me" className="social-link" style={{'--sc': '#25D366'}}>💬 WhatsApp</a>
               </div>
             </div>
           </div>
