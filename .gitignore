@@ -1,0 +1,16 @@
+# Ignore node modules in any subdirectory
+node_modules/
+
+# macOS files
+.DS_Store
+
+# dotenv files
+*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Build output
+/build
+/dist
